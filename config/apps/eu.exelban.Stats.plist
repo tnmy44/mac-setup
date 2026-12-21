@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BAT_mini_label</key>
+	<false/>
+	<key>Battery_barChart_position</key>
+	<integer>4</integer>
+	<key>Battery_batteryDetails_position</key>
+	<integer>1</integer>
+	<key>Battery_battery_additional</key>
+	<string>none</string>
+	<key>Battery_battery_color</key>
+	<true/>
+	<key>Battery_battery_position</key>
+	<integer>0</integer>
+	<key>Battery_label_position</key>
+	<integer>3</integer>
+	<key>Battery_mini_position</key>
+	<integer>2</integer>
+	<key>Battery_oneView</key>
+	<true/>
+	<key>Battery_state</key>
+	<true/>
+	<key>Battery_widget</key>
+	<string>battery,battery_details</string>
+	<key>Clock_icon_position</key>
+	<integer>2</integer>
+	<key>Clock_label_position</key>
+	<integer>1</integer>
+	<key>Clock_list</key>
+	<data>
+	W3sidHoiOiJsb2NhbCIsImNhbGVuZGFyIjoiZ3JlZ29yaWFuIiwiZW5hYmxlZCI6dHJ1
+	ZSwibmFtZSI6IkxvY2FsIiwiZm9ybWF0IjoiRSBkZCBNTU0gaDptbTpzcyBhIiwiaWQi
+	OiJCMUIxMDdEOS0zMUU0LTQwNjUtQjE5Mi0xQzVENzgzM0RCMzkifSx7InR6IjoiQW1l
+	cmljYVwvTG9zX0FuZ2VsZXMiLCJjYWxlbmRhciI6ImdyZWdvcmlhbiIsImVuYWJsZWQi
+	OmZhbHNlLCJuYW1lIjoiU0ZPIiwiZm9ybWF0IjoiRSBkZCBNTU0gaDptbTpzcyBhIiwi
+	aWQiOiJDOUVBNzhFRi00QTUyLTQwQTAtOTFBMi03RTNCNkZCMTFDRDAifSx7InR6Ijoi
+	MCIsImNhbGVuZGFyIjoiZ3JlZ29yaWFuIiwiZW5hYmxlZCI6ZmFsc2UsIm5hbWUiOiJH
+	TVQiLCJmb3JtYXQiOiJFIGRkIE1NTSBoOm1tOnNzIGEiLCJpZCI6IjdDMzc5QjE3LUI1
+	NTMtNEE4Ri05MTM5LTRBMzM1Mjc2NkEzOCJ9LHsidHoiOiI1OjMwIiwiY2FsZW5kYXIi
+	OiJncmVnb3JpYW4iLCJlbmFibGVkIjpmYWxzZSwibmFtZSI6IkluZGlhIiwiZm9ybWF0
+	IjoiRSBkZCBNTU0gaDptbTpzcyBhIiwiaWQiOiJCRDQwMEVBRS1FQjdBLTQ5RkYtQTY5
+	RC01OUI2MkJGNEMwNkYifV0=
+	</data>
+	<key>Clock_stack_position</key>
+	<integer>0</integer>
+	<key>Clock_state</key>
+	<true/>
+	<key>Clock_widget</key>
+	<string>sensors</string>
+	<key>Disk_state</key>
+	<true/>
+	<key>LaunchAtLoginNext</key>
+	<true/>
+	<key>Macintosh HD_file:///_usedSpace</key>
+	<true/>
+	<key>NSStatusItem Preferred Position Battery</key>
+	<real>425.0</real>
+	<key>NSStatusItem Preferred Position CPU_mini</key>
+	<real>546.0</real>
+	<key>NSStatusItem Preferred Position Clock_sensors</key>
+	<real>261.0</real>
+	<key>NSStatusItem Preferred Position Disk_mini</key>
+	<real>735.0</real>
+	<key>NSStatusItem Preferred Position RAM_mini</key>
+	<real>499.0</real>
+	<key>Network_speed_icon</key>
+	<string>arrows</string>
+	<key>Network_state</key>
+	<false/>
+	<key>RAM_state</key>
+	<true/>
+	<key>runAtLoginInitialized</key>
+	<true/>
+	<key>setupProcess</key>
+	<true/>
+	<key>telemetry</key>
+	<false/>
+	<key>update-interval</key>
+	<string>Silent</string>
+</dict>
+</plist>

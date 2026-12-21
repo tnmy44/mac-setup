@@ -1,0 +1,7 @@
+{
+  "theme": "auto",
+  "statusLine": {
+    "command": "STATUSLINE_CHECK_UPDATES=false ~/.claude/statusline/statusline.sh",
+    "type": "command"
+  }
+}

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSStatusItem Preferred Position hiddenbar_expandcollapse</key>
+	<real>593.0</real>
+	<key>NSStatusItem VisibleCC hiddenbar_separate</key>
+	<false/>
+	<key>SUEnableAutomaticChecks</key>
+	<false/>
+	<key>SUSendProfileInfo</key>
+	<false/>
+	<key>areSeparatorsHidden</key>
+	<true/>
+	<key>isAutoStart</key>
+	<true/>
+	<key>pinnedSections</key>
+	<dict>
+		<key>com.apple.UIKitSystemApp</key>
+		<integer>0</integer>
+		<key>com.apple.chronod</key>
+		<integer>0</integer>
+		<key>com.apple.sharingd</key>
+		<integer>0</integer>
+		<key>eu.exelban.Stats</key>
+		<integer>0</integer>
+	</dict>
+	<key>presentationModeActive</key>
+	<false/>
+	<key>useFullStatusBarOnExpandEnabled</key>
+	<false/>
+</dict>
+</plist>
